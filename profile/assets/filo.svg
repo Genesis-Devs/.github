@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 40" width="1280" height="40" role="img" aria-label="">
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="-300" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#a9dce4" stop-opacity="0"/><stop offset=".5" stop-color="#a9dce4"/><stop offset="1" stop-color="#a9dce4" stop-opacity="0"/>
+<animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1900 0" dur="5s" repeatCount="indefinite"/></linearGradient></defs>
+<path d="M200 20 H600 M680 20 H1080" stroke="#9e978a" stroke-opacity=".55"/>
+<path d="M200 20 H600 M680 20 H1080" stroke="url(#g)" stroke-width="2"/>
+<path d="M628 20 L640 8 L652 20 L640 32 Z" fill="none" stroke="#e5dfd2" stroke-opacity=".8"/>
+<circle cx="640" cy="20" r="3" fill="#a9dce4"><animate attributeName="opacity" values=".3;1;.3" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="612" cy="20" r="2" fill="#e5dfd2" fill-opacity=".7"/><circle cx="668" cy="20" r="2" fill="#e5dfd2" fill-opacity=".7"/>
+</svg>
