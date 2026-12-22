@@ -39,26 +39,13 @@ You wake inside a ceramic shell with no memory. You are a **Nascent**: if you fa
 Twenty-six arches cross the lake and hold up nothing: whoever built the world tried out its shapes here before making them for real.
 Further on stand seven towers three hundred metres tall, and the **Spire**, a thorn of glass as big as a mountain. You can walk to the arches from Ciaccende, the first village.
 
-### Every step lands
-
-<p align="center">
-  <a href="https://genesis-devs.github.io/diario.html#voce-20"><picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Genesis-Devs/.github/main/profile/assets/mosse.webp">
-    <source type="image/avif" srcset="https://raw.githubusercontent.com/Genesis-Devs/.github/main/profile/assets/mosse.avif">
-    <img src="https://raw.githubusercontent.com/Genesis-Devs/.github/main/profile/assets/mosse.webp" width="100%" alt="The heroine runs, jumps and slides, then fights with sword and shield, spear and hammer.">
-  </picture></a>
-</p>
-
-Sword, spear and hammer each have their own guard, their own way of running and their own blows.
-We start from the work of professional animators and fit it to the ground step by step: the foot lands, stays put and lifts off, even when you brake or turn straight back.
-
 ### The water answers
 
 <p align="center">
   <a href="https://genesis-devs.github.io/diario.html#voce-20"><picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Genesis-Devs/.github/main/profile/assets/acqua.webp">
-    <source type="image/avif" srcset="https://raw.githubusercontent.com/Genesis-Devs/.github/main/profile/assets/acqua.avif">
-    <img src="https://raw.githubusercontent.com/Genesis-Devs/.github/main/profile/assets/acqua.webp" width="100%" alt="The heroine runs into the lake, fights a duel in the shallows and dives off a pier.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Genesis-Devs/.github/main/profile/assets/lago.webp">
+    <source type="image/avif" srcset="https://raw.githubusercontent.com/Genesis-Devs/.github/main/profile/assets/lago.avif">
+    <img src="https://raw.githubusercontent.com/Genesis-Devs/.github/main/profile/assets/lago.webp" width="100%" alt="The arches of Cantorya standing in the lake, with mist on the water and the mountains behind.">
   </picture></a>
 </p>
 
@@ -70,13 +57,22 @@ Wade in up to the waist and no further: Nascents come out of a shell the fire ne
 <p align="center">
   <a href="https://genesis-devs.github.io/diario.html#voce-21"><picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Genesis-Devs/.github/main/profile/assets/culla.webp">
-    <source type="image/avif" srcset="https://raw.githubusercontent.com/Genesis-Devs/.github/main/profile/assets/culla.avif">
+    <source type="image/avif" srcset="https://raw.githubusercontent.com/Genesis-Devs/.github/main/profile/assets/culla-dentro.avif">
     <img src="https://raw.githubusercontent.com/Genesis-Devs/.github/main/profile/assets/culla.webp" width="100%" alt="The Cradle: a ceramic shell hanging in the sky and, inside, the heroine by the fire and the niches that hold what she gathered.">
   </picture></a>
 </p>
 
 The shell you woke up in, stapled back together, is your home: the **Cradle**. Hold your breath and you are inside, from anywhere on the map. Hold it again and you are back exactly where you were.
 The niches in the wall are your storage, and they really show what you have put away.
+
+### Fifty things to gather
+
+<p align="center">
+  <a href="https://genesis-devs.github.io/diario.html#voce-21"><img src="https://raw.githubusercontent.com/Genesis-Devs/.github/main/profile/assets/cose.webp" width="100%" alt="The fifty things to gather, modelled one by one."></a>
+</p>
+
+We modelled fifty things to gather, one by one. On the ground they have no rings and no arrows.
+You can tell them by a few ice-coloured sparks, because they still hold a little warmth.
 
 ### You sing, and ceramic obeys
 
